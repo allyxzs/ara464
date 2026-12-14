@@ -1,0 +1,4 @@
+# Regras da vitrine
+loja:
+  slug-pattern: "^[a-z0-9-]+$"
+  moeda: BRL
