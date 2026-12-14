@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 464 Laço: bastidor de bordado com um nó vermelho apertado e alfinete de cabeça de vidro">
+  <rect width="240" height="240" fill="#f3ead8"/>
+  <rect x="108" y="6" width="24" height="30" rx="4" fill="#b9b9b9" stroke="#6f6f6f" stroke-width="2.4"/>
+  <circle cx="120" cy="8" r="9" fill="none" stroke="#6f6f6f" stroke-width="4.4"/>
+  <circle cx="120" cy="132" r="94" fill="#faf3e0" stroke="#8a5f36" stroke-width="15"/>
+  <circle cx="120" cy="132" r="94" fill="none" stroke="#a97a48" stroke-width="3.4" stroke-dasharray="3 8"/>
+  <circle cx="120" cy="132" r="85" fill="none" stroke="#e7d9b8" stroke-width="2"/>
+  <path d="M 52 96 Q 120 40 150 104 Q 176 158 118 168 Q 66 176 76 128 Q 84 92 128 104" fill="none" stroke="#3e6d9c" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 70 176 Q 120 204 172 160" fill="none" stroke="#4d7c5f" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="128" cy="118" rx="27" ry="19" fill="none" stroke="#b3402a" stroke-width="7"/>
+  <ellipse cx="128" cy="118" rx="13" ry="9" fill="none" stroke="#b3402a" stroke-width="5"/>
+  <line x1="158" y1="76" x2="134" y2="110" stroke="#8d8d8d" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="162" cy="70" r="13" fill="#b3402a" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="157" cy="65" r="4" fill="#ffffff" opacity="0.75"/>
+</svg>
